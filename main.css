@@ -5,6 +5,7 @@
     font-family: Roboto, sans-serif;
 }
 
+
 .container {
     max-width: 1024px;
     height: 100%;
@@ -22,6 +23,7 @@ header{
     background-color: black;
     color: #fff;
     margin-bottom: 24px;
+    font-weight: bold;
 }
 
 
@@ -59,10 +61,87 @@ header h1{
     border: 4px solid;
 }
 
-.sobre-loja h2{
+section h2{
+
     margin-bottom: 24px;
     padding-bottom: 16px;
     border-bottom: 2px solid ;
     font-style: italic;
     
+}
+
+.produtos h2{
+    padding-left: 16px;
+}
+
+
+.produto{
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    column-gap: 2px;
+    row-gap: 5%;
+}
+
+
+.produto h3{
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    color: #fff;
+    margin-bottom: 8px;
+    padding: 8px 0;
+
+}
+
+.camisa {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.produto .camisa img{
+        width: 100%;
+}
+
+.camisa p{
+    padding: 16px;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.camisa button{
+    width: 100%;
+    background-color: red;
+    color: #fff;
+    padding: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1023px) {
+    
+    .produto{
+    display: grid;
+    grid-template-columns: repeat(3, 33%);
+    column-gap: 2px;
+    row-gap: 5%;
+    font-size: 1;
+}
+}
+
+@media screen and (max-width: 640px) {
+    body{
+            font-size: 0.8em;
+    }
+    .produto{
+    display: block;
+
+}
+    .produto img{
+    height: 80%;
+    }
 }
