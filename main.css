@@ -144,4 +144,8 @@ section h2{
     .produto img{
     height: 80%;
     }
+
+    .camisa{
+        margin-bottom: 24px;
+    }
 }
